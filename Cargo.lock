@@ -365,9 +365,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-ec2"
-version = "1.284.0"
+version = "1.285.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d011f07724386c7a3169ddb62445a6167668966ffa24b483efbcafcb3be30597"
+checksum = "8b72eb6f58421be23a3f5c43cc8c33017cd018e84cf84b3f82e24ccc0ceb1948"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
@@ -391,9 +391,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-ecr"
-version = "1.143.0"
+version = "1.144.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "beb779d0e6452ae42947fc30c84e6848c4fdd57e7d68f82877761f7f2333b6a8"
+checksum = "6c319a86877f5abf22fa06155e4b50b6399e84f1df3230551df2afb8cf0f3391"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
@@ -6266,9 +6266,9 @@ dependencies = [
 
 [[package]]
 name = "zip"
-version = "9.8.2"
+version = "9.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2d8dbe089cf6b0448b78f5fc50139ab5aaa40d08ac07cdc1baf2c13add35fcce"
+checksum = "07db37dec4a7c468df4723fba4cadb4822d1d0f10dbea367100b6a6881b2a9c9"
 dependencies = [
  "constant_time_eq",
  "crc32fast",
